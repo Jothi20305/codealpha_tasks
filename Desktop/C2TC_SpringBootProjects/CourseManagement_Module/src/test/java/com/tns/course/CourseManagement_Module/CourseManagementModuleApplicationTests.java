@@ -9,5 +9,4 @@ class CourseManagementModuleApplicationTests {
 	@Test
 	void contextLoads() {
 	}
-
 }

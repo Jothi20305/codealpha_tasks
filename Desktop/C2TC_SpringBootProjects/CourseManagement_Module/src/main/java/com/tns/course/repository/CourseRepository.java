@@ -12,7 +12,6 @@ import org.springframework.data.repository.query.Param;
 import com.tns.course.entity.Course;
 
 public interface CourseRepository extends JpaRepository<Course, Long> {
-	
 	//Automated Custom Queries
 	//Retrieve a course by its title
 	List<Course> findByTitle(String title);
