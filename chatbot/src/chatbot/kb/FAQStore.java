@@ -9,7 +9,6 @@ public class FAQStore {
         public final String answer;
         public QA(String q, String a) { this.question = q; this.answer = a; }
     }
-
     private final List<QA> data = new ArrayList<>();
     private final TextPreprocessor pre;
 

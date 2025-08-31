@@ -5,7 +5,6 @@ import java.util.*;
 
 public class SimpleClassifier {
     private final TextPreprocessor pre;
-
     // keyword sets for rule-based intents
     private final Set<String> greet = new HashSet<>(Arrays.asList("hi","hello","hey","yo","morning","evening"));
     private final Set<String> bye   = new HashSet<>(Arrays.asList("bye","goodbye","see","later","quit","exit"));

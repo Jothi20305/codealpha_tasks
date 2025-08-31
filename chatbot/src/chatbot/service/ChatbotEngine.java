@@ -25,7 +25,7 @@ public class ChatbotEngine {
             case NAME:     return "I’m Nova, a Java-based chatbot. Nice to meet you!";
             case UNKNOWN:
             default:
-                // Try FAQ similarity
+                
                 String ans = faq.bestMatch(user);
                 return (ans != null) ? ans
                         : "I’m not sure yet. Could you rephrase or ask about AI, NLP, or your project?";

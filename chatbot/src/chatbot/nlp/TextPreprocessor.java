@@ -12,6 +12,7 @@ public class TextPreprocessor {
 
     private static final Pattern TOKENIZER = Pattern.compile("[a-z0-9]+");
 
+    
     public List<String> preprocess(String text) {
         text = text == null ? "" : text.toLowerCase(Locale.ROOT);
         Matcher m = TOKENIZER.matcher(text);

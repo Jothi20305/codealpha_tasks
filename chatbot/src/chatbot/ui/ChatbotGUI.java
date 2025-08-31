@@ -31,6 +31,7 @@ public class ChatbotGUI extends JFrame {
         add(header, BorderLayout.NORTH);
 
         // Chat area (styled text)
+        
         chatPane.setEditable(false);
         chatPane.setFont(new Font("Segoe UI", Font.PLAIN, 15));
         chatPane.setBackground(new Color(245, 245, 245));
